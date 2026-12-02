@@ -4,6 +4,7 @@
   "description": "SportFM TV Player",
   "main": "index.js",
   "appName": "SportFM TV",
-  "appPath": "https://www.sportfmtv.gr",
-  "packageType": "app"
+  "websiteURL": "https://www.sportfmtv.gr",
+  "packageType": "mods"
 }
+
