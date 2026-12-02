@@ -1,1 +1,2 @@
-window.location.href = 'https://www.sportfmtv.gr';
+console.log('SportFM TV loaded');
+
