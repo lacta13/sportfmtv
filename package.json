@@ -1,0 +1,9 @@
+{
+  "name": "sportfmtv",
+  "version": "1.0.0",
+  "description": "SportFM TV Player",
+  "main": "index.js",
+  "appName": "SportFM TV",
+  "appPath": "https://www.sportfmtv.gr",
+  "packageType": "app"
+}
